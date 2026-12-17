@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import MobileMenu from "./MobileMenu";
+import cv from "../../assets/jawad-koueder-cv.pdf";
 import "./Navbar.css";
 
 const navLinks = [
@@ -55,9 +56,9 @@ function Navbar() {
         {/* ===== Actions ===== */}
         <div className="navbar__actions">
           <a
-            href="/assets/jawad-koueder-cv.pdf"
+            href={cv}
             className="navbar__cv-btn"
-            download
+            download="jawad-koueder-cv.pdf"
           >
             <svg
               width="16"

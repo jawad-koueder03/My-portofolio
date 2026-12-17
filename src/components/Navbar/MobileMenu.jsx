@@ -1,3 +1,4 @@
+import cv from "../../assets/jawad-koueder-cv.pdf";
 import "./MobileMenu.css";
 
 function MobileMenu({ isOpen, onClose, links }) {
@@ -22,9 +23,9 @@ function MobileMenu({ isOpen, onClose, links }) {
         </ul>
 
         <a
-          href="/assets/jawad-koueder-cv.pdf"
+          href={cv}
           className="mobile-menu__cv"
-          download
+          download="jawad-koueder-cv.pdf"
           onClick={onClose}
         >
           <svg
